@@ -10,3 +10,9 @@ cd iris-classifier
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 python src/train.py
+
+## everytime I change code run
+
+git add .
+git commit -m "Short, meaningful message"
+git push
